@@ -71,6 +71,7 @@
         
         .nav-item.active svg, .nav-item.active i {
              stroke: white;
+             color: white; /* Added for the Rupee icon */
         }
         
         /* For Webkit browsers */
@@ -182,6 +183,19 @@
         .toast-info { background-color: #3b82f6;
  }
         
+        /* --- Colorful Icons --- */
+        .nav-item:not(.active) .feather-home { stroke: #3b82f6; /* blue-500 */ }
+        .nav-item:not(.active) .feather-plus-circle { stroke: #22c55e; /* green-500 */ }
+        .nav-item:not(.active) .feather-calendar { stroke: #8b5cf6; /* violet-500 */ }
+        .nav-item:not(.active) .feather-list { stroke: #6366f1; /* indigo-500 */ }
+        .nav-item:not(.active) .feather-bar-chart-2 { stroke: #f97316; /* orange-500 */ }
+        .nav-item:not(.active) .feather-file-text { stroke: #0ea5e9; /* sky-500 */ }
+        .nav-item:not(.active) .feather-user { stroke: #64748b; /* slate-500 */ }
+        .nav-item:not(.active) .feather-award { stroke: #f59e0b; /* amber-500 */ }
+        
+        /* Special case for the Rupee symbol which is not a feather icon */
+        .nav-item[data-page="fund-management"]:not(.active) i { color: #10b981; /* emerald-500 */ }
+
     </style>
 </head>
 <body class="antialiased">
@@ -2283,3 +2297,4 @@
     </script>
 </body>
 </html>
+
